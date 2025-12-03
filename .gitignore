@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual envs / editors
+.venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# Large data and artifacts (regenerate locally)
+all_positions_shards/
+grid_shards/
+calculated/
+shards_only_eval/
+data_archives/
+weights_export/
+*.npz
+
+# Model checkpoints (keep only the best wide model)
+*.pt
+!mlp_dual_model_wide.pt
+
+# Archives / logs
+*.tar.gz
+*.log
